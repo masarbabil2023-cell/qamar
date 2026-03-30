@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-dark: #0A0A0A;
+  --color-brand-accent: #E11D48;
+  --color-brand-gray: #F5F5F5;
+  --color-brand-muted: #737373;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+  }
+  
+  body {
+    @apply bg-white text-brand-dark antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+.btn-primary {
+  @apply bg-brand-accent text-white px-6 py-3 rounded-xl font-bold transition-all hover:scale-105 active:scale-95 shadow-lg shadow-brand-accent/20;
+}
+
+.btn-secondary {
+  @apply bg-brand-dark text-white px-6 py-3 rounded-xl font-bold transition-all hover:bg-brand-dark/90 active:scale-95 shadow-lg shadow-brand-dark/20;
+}
+
+.btn-outline {
+  @apply border-2 border-brand-dark text-brand-dark px-6 py-3 rounded-xl font-bold transition-all hover:bg-brand-dark hover:text-white active:scale-95;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl;
+}
